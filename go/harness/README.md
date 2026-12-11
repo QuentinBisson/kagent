@@ -40,6 +40,7 @@ runtime events -> runtime/a2a      private A2A task stream
 | [`runtime/runtime.go`](runtime/runtime.go) | Public runtime-neutral turn, event, sink, and outcome model |
 | [`runtime/a2a`](runtime/a2a) | Serializes Actor execution and maps runtime events to upstream A2A events |
 | [`runtime/continuation`](runtime/continuation) | Atomically persists the one native continuation ID owned by an Actor |
+| [`runtime/procutil`](runtime/procutil) | Public helpers for BYO harnesses to signal child processes, bound captured output, and write private files |
 | [`internal/utils`](internal/utils) | Bounded diagnostic capture, private-file materialization, and process-group signaling |
 
 The native runtimes deliberately share only mechanisms. Claude- or
